@@ -17,7 +17,7 @@
 
 ## 👋 Who I Am
 
-I'm **Anush Pathak** — Founder of **[Likha Parchi Pvt. Ltd.](https://likhaparchiweb.vercel.app)**, a graphic designer by craft, and a tech & AI professional by curiosity. I design brand-first visuals that stick, and I build with AI agents, automation, and LLM tooling on the side.
+I'm **Anush Pathak** , a graphic designer by craft, and a tech & AI professional by curiosity. I design brand-first visuals that stick, and I build with AI agents, automation, and LLM tooling on the side.
 
 - 🎨 **Design:** brand identity, campaign creatives, mnemonic design, Adobe Illustrator / Photoshop / Figma
 - 🤖 **Tech & AI:** agentic AI, MCP servers, LLM-powered tools, image generation pipelines
